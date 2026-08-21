@@ -1,0 +1,72 @@
+[
+  {
+    "id": "LNK-001",
+    "tipo": "Link",
+    "operadora": "Claro",
+    "circuito": "CIR-ITJ-001",
+    "unidade": "Itajubá",
+    "local": "CPD",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "LNK-002",
+    "tipo": "Link",
+    "operadora": "Vivo",
+    "circuito": "CIR-PAA-002",
+    "unidade": "Pouso Alegre",
+    "local": "CPD",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "LNK-003",
+    "tipo": "Link",
+    "operadora": "TIM",
+    "circuito": "CIR-SP-003",
+    "unidade": "São Paulo",
+    "local": "Data center",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "LNK-004",
+    "tipo": "Link",
+    "operadora": "Algar",
+    "circuito": "CIR-CPS-004",
+    "unidade": "Campinas",
+    "local": "CPD",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "LNK-005",
+    "tipo": "Link",
+    "operadora": "Oi",
+    "circuito": "CIR-BH-005",
+    "unidade": "Belo Horizonte",
+    "local": "CPD",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "LNK-006",
+    "tipo": "Link",
+    "operadora": "Vero",
+    "circuito": "CIR-VGA-006",
+    "unidade": "Varginha",
+    "local": "Recepção",
+    "status": "Ativo",
+    "obs": ""
+  },
+  {
+    "id": "CHP-001",
+    "tipo": "Chip",
+    "operadora": "Claro",
+    "circuito": "CHIP-SSJ-001",
+    "unidade": "São José",
+    "local": "Rastreador",
+    "status": "Ativo",
+    "obs": ""
+  }
+]
